@@ -1,5 +1,8 @@
 <template>
-  <v-card :to="`/pokemon/${pokemon.id}`">
+  <v-card
+    :to="`/pokemon/${pokemon.id}`"
+    hover
+  >
     <v-img
       :src="getImageUrl(pokemon.img)"
       :alt="pokemon.name"

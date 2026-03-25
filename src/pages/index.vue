@@ -33,8 +33,9 @@
     >
       {{ error }}
     </v-alert>
+
     <!-- TODO: Afficher les Pokémon ici -->
-    <v-row>
+    <v-row v-else>
       <v-col
         v-for="pokemon in pokemons"
         :key="pokemon.id"
